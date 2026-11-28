@@ -18,7 +18,7 @@
 - 🧠 Backend engineer who works deep inside databases, search engines, storage engines and lakehouse formats
 - 🏗️ I contribute to the core of Sourcegraph's zoekt, Argo CD, Lance, Apache XTable, Apache Hudi and Apache Pinot
 - 📚 I get productive fast in large unfamiliar codebases and ship changes that maintainers merge, backed by tests
-- 🤖 I build my own systems too, from an LLM-driven options trading engine to market screeners with backtests
+- 🔭 Currently working on Lance, Apache Pinot, Trino and Argo CD
 - 🌍 Based in India and open to remote backend and infrastructure roles
 - 💬 Ask me about Go, Rust, Java, Python, search indexing, query engines and table formats
 
@@ -45,13 +45,6 @@
 | <img src="https://github.com/VictoriaMetrics.png?size=40" width="20" /> [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/pull/11988) | 1 | Regex literal prefix optimization in the query path |
 | <img src="https://github.com/oxidecomputer.png?size=40" width="20" /> [oxidecomputer/typify](https://github.com/oxidecomputer/typify/pull/1112) | 2 | JSON Schema to Rust type generation |
 | <img src="https://github.com/canonical.png?size=40" width="20" /> [canonical/operator](https://github.com/canonical/operator/pull/2917) | 1 | Pebble notice handling in the charm testing harness |
-
-## 🧪 Side Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| [trade-ai](https://github.com/Indian-boult/trade-ai) | LLM-driven NIFTY options paper trading with hard risk guards and a daily trade journal | Python, SQLite |
-| [fade-screener](https://github.com/Indian-boult/fade-screener) | Finds NSE stocks that spike 5% by 09:45 and fade back by noon, with a 60-day backtest | Python |
 
 ## 📊 GitHub Stats
 
