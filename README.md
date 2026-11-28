@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Neeraj 👋</h1>
-<h3 align="center">Backend Engineer • Open Source Contributor • Databases and Search</h3>
+<h3 align="center">Backend Engineer • Data Infrastructure • Open Source Contributor</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=I+fix+real+bugs+in+open-source+infrastructure;50%2B+merged+PRs+across+16+projects;Go+%E2%80%A2+Rust+%E2%80%A2+Java+%E2%80%A2+Python;Open+to+remote+backend+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Backend+engineer+building+data+infrastructure;Contributor+to+zoekt%2C+Argo+CD%2C+Lance+and+Apache+projects;Go+%E2%80%A2+Rust+%E2%80%A2+Java+%E2%80%A2+Python;Open+to+remote+backend+roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,12 +15,12 @@
 
 ## 👨‍💻 About Me
 
-- 🔍 I find and fix real bugs in databases, search engines, lakehouse formats and Kubernetes tools
-- ✅ Every fix ships with a test that fails on main and passes with the change
-- 🏆 50+ merged pull requests, 34 of them in Sourcegraph's zoekt code search engine
-- 🧰 Recent work in Argo CD, Lance, Apache XTable, Apache Hudi, Apache Pinot, Juju and WooCommerce
+- 🧠 Backend engineer who works deep inside databases, search engines, storage engines and lakehouse formats
+- 🏗️ I contribute to the core of Sourcegraph's zoekt, Argo CD, Lance, Apache XTable, Apache Hudi and Apache Pinot
+- 📚 I get productive fast in large unfamiliar codebases and ship changes that maintainers merge, backed by tests
+- 🤖 I build my own systems too, from an LLM-driven options trading engine to market screeners with backtests
 - 🌍 Based in India and open to remote backend and infrastructure roles
-- 💬 Ask me about Go, Rust, Java, Python, search indexing and table formats
+- 💬 Ask me about Go, Rust, Java, Python, search indexing, query engines and table formats
 
 ## 🛠️ Tech Stack
 
@@ -30,21 +30,21 @@
 
 ## 🚀 Open Source Contributions
 
-| Project | Merged | What I fixed |
+| Project | Merged | What I worked on |
 |---|:---:|---|
-| <img src="https://github.com/sourcegraph.png?size=40" width="20" /> [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 34 | BM25 terms for regexp and word matches, compound shards kept safe through vacuum and merge, submodules indexed at the pinned commit |
-| <img src="https://github.com/ava-labs.png?size=40" width="20" /> [ava-labs/firewood](https://github.com/ava-labs/firewood/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 4 | eth_get_proof for an absent account, account fields lost on rebase, change proofs with an empty end key |
-| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/incubator-xtable](https://github.com/apache/incubator-xtable/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 4 | Delta column stats under column mapping, nested column stats in Delta Kernel, Iceberg files without column stats |
-| <img src="https://github.com/woocommerce.png?size=40" width="20" /> [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Analytics refresh when Week Starts On changes, legacy gateway errors in the Checkout block |
-| <img src="https://github.com/supabase.png?size=40" width="20" /> [supabase/realtime](https://github.com/supabase/realtime/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Request id baggage key read at runtime, flaky log capture tests |
-| <img src="https://github.com/argoproj.png?size=40" width="20" /> [argoproj/argo-cd](https://github.com/argoproj/argo-cd/pull/31146) | 1 | A resumed Job reported as finished, which ended hook Jobs early |
-| <img src="https://github.com/lance-format.png?size=40" width="20" /> [lance-format/lance](https://github.com/lance-format/lance/pull/11316) | 1 | Wide FixedSizeList of Boolean columns written correctly |
-| <img src="https://github.com/juju.png?size=40" width="20" /> [juju/juju](https://github.com/juju/juju/pull/23917) | 1 | Azure Cobalt arm64 VM sizes treated as amd64 |
-| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/pinot](https://github.com/apache/pinot/pull/20331) | 1 | ClassCastException in range filters on version 1 range indexes |
-| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/hudi](https://github.com/apache/hudi/pull/20742) | 1 | Wrong data skipping through BitwiseOr and non-constant operands |
-| <img src="https://github.com/VictoriaMetrics.png?size=40" width="20" /> [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/pull/11988) | 1 | Regexp literal prefix kept when a word boundary follows it |
-| <img src="https://github.com/oxidecomputer.png?size=40" width="20" /> [oxidecomputer/typify](https://github.com/oxidecomputer/typify/pull/1112) | 2 | format ignored on non-string schemas, newtype defaults kept in typespace |
-| <img src="https://github.com/canonical.png?size=40" width="20" /> [canonical/operator](https://github.com/canonical/operator/pull/2917) | 1 | Pebble notices filtered by type in ops.testing |
+| <img src="https://github.com/sourcegraph.png?size=40" width="20" /> [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 34 | Search ranking with BM25, the compound shard lifecycle in the index server, git submodule and delta indexing |
+| <img src="https://github.com/ava-labs.png?size=40" width="20" /> [ava-labs/firewood](https://github.com/ava-labs/firewood/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 4 | Merkle proofs for Ethereum state, proposal rebase under ethhash, node reuse in the storage layer |
+| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/incubator-xtable](https://github.com/apache/incubator-xtable/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 4 | Column statistics translation between Delta Lake, Iceberg and Hudi, including column mapping and nested fields |
+| <img src="https://github.com/woocommerce.png?size=40" width="20" /> [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Analytics report caching and payment error handling in the Checkout block |
+| <img src="https://github.com/supabase.png?size=40" width="20" /> [supabase/realtime](https://github.com/supabase/realtime/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Request tracing through baggage and test reliability |
+| <img src="https://github.com/argoproj.png?size=40" width="20" /> [argoproj/argo-cd](https://github.com/argoproj/argo-cd/pull/31146) | 1 | Health assessment of resumed Kubernetes Jobs and sync hook ordering |
+| <img src="https://github.com/lance-format.png?size=40" width="20" /> [lance-format/lance](https://github.com/lance-format/lance/pull/11316) | 1 | Columnar encoding of FixedSizeList Boolean data |
+| <img src="https://github.com/juju.png?size=40" width="20" /> [juju/juju](https://github.com/juju/juju/pull/23917) | 1 | Azure provider support for arm64 Cobalt VM sizes |
+| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/pinot](https://github.com/apache/pinot/pull/20331) | 1 | Range index filtering under null handling |
+| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/hudi](https://github.com/apache/hudi/pull/20742) | 1 | Data skipping in Spark query planning |
+| <img src="https://github.com/VictoriaMetrics.png?size=40" width="20" /> [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/pull/11988) | 1 | Regex literal prefix optimization in the query path |
+| <img src="https://github.com/oxidecomputer.png?size=40" width="20" /> [oxidecomputer/typify](https://github.com/oxidecomputer/typify/pull/1112) | 2 | JSON Schema to Rust type generation |
+| <img src="https://github.com/canonical.png?size=40" width="20" /> [canonical/operator](https://github.com/canonical/operator/pull/2917) | 1 | Pebble notice handling in the charm testing harness |
 
 ## 🧪 Side Projects
 
