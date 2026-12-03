@@ -10,6 +10,7 @@
   <a href="https://github.com/sourcegraph/zoekt/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged"><img src="https://img.shields.io/badge/zoekt-34%20merged-2ea44f?style=for-the-badge&logo=sourcegraph&logoColor=white" alt="zoekt" /></a>
   <a href="https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged"><img src="https://img.shields.io/badge/lance-6%20merged-0969da?style=for-the-badge&logo=rust&logoColor=white" alt="lance" /></a>
   <img src="https://img.shields.io/badge/based%20in-India-FF9933?style=for-the-badge" alt="India" />
+  <a href="mailto:neeraj.bryant1998@gmail.com"><img src="https://img.shields.io/badge/email-neeraj.bryant1998%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -21,6 +22,7 @@
 - 📚 I get productive fast in large unfamiliar codebases and ship changes that maintainers merge, backed by tests
 - 🔭 Currently working on Lance, Apache Pinot, Trino and Argo CD
 - 🌍 Based in India and open to remote backend and infrastructure roles
+- 📫 Reach me at neeraj.bryant1998@gmail.com
 - 💬 Ask me about Go, Rust, Java, Python, search indexing, query engines and table formats
 
 ## 🛠️ Tech Stack
@@ -37,12 +39,12 @@
 | <img src="https://github.com/lance-format.png?size=40" width="20" /> [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 6 | Columnar encoding of FixedSizeList Boolean data, BTree and label list index planning, vector search prefilters and dataset cleanup |
 | <img src="https://github.com/apache.png?size=40" width="20" /> [apache/incubator-xtable](https://github.com/apache/incubator-xtable/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 5 | Column statistics translation between Delta Lake, Iceberg and Hudi, including column mapping, nested fields and timestamp precision |
 | <img src="https://github.com/ava-labs.png?size=40" width="20" /> [ava-labs/firewood](https://github.com/ava-labs/firewood/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 4 | Merkle proofs for Ethereum state, proposal rebase under ethhash, node reuse in the storage layer |
-| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/hudi](https://github.com/apache/hudi/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Data skipping in Spark query planning and schema evolution through Spark SQL |
+| <img src="https://github.com/woocommerce.png?size=40" width="20" /> [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 4 | Analytics report caching, refund and coupon sync in the order lookup tables, payment error handling in the Checkout block |
+| <img src="https://github.com/apache.png?size=40" width="20" /> [apache/hudi](https://github.com/apache/hudi/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 3 | Data skipping and expression index statistics in Spark query planning, schema evolution through Spark SQL |
 | <img src="https://github.com/canonical.png?size=40" width="20" /> [canonical/operator](https://github.com/canonical/operator/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Pebble notice handling and the consistency checker in the charm testing harness |
 | <img src="https://github.com/ClickHouse.png?size=40" width="20" /> [ClickHouse/clickhouse-rs](https://github.com/ClickHouse/clickhouse-rs/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Role settings on INSERT requests and deterministic integration tests |
-| <img src="https://github.com/woocommerce.png?size=40" width="20" /> [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Analytics report caching and payment error handling in the Checkout block |
 | <img src="https://github.com/supabase.png?size=40" width="20" /> [supabase/realtime](https://github.com/supabase/realtime/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged) | 2 | Request tracing through baggage and test reliability |
-| <img src="https://github.com/oxidecomputer.png?size=40" width="20" /> [oxidecomputer/typify](https://github.com/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged+org%3Aoxidecomputer) | 2 | JSON Schema to Rust type generation in typify and typespace |
+| <img src="https://github.com/oxidecomputer.png?size=40" width="20" /> [oxidecomputer/typify](https://github.com/pulls?q=is%3Apr+author%3AIndian-boult+is%3Amerged+org%3Aoxidecomputer) | 3 | JSON Schema to Rust type generation in typify and typespace |
 | <img src="https://github.com/argoproj.png?size=40" width="20" /> [argoproj/argo-cd](https://github.com/argoproj/argo-cd/pull/31146) | 1 | Health assessment of resumed Kubernetes Jobs and sync hook ordering |
 | <img src="https://github.com/apache.png?size=40" width="20" /> [apache/pinot](https://github.com/apache/pinot/pull/20331) | 1 | Range index filtering under null handling |
 | <img src="https://github.com/VictoriaMetrics.png?size=40" width="20" /> [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/pull/11988) | 1 | Regex literal prefix optimization in the query path |
