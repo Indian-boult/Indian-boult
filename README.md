@@ -20,7 +20,7 @@
 - 🧠 Backend engineer who works deep inside databases, search engines, storage engines and lakehouse formats
 - 🏗️ I contribute to the core of Sourcegraph's zoekt, Lance, Apache XTable, Apache Hudi, Apache Pinot and Argo CD
 - 📚 I get productive fast in large unfamiliar codebases and ship changes that maintainers merge, backed by tests
-- 🔭 Currently working on Apache XTable, Apache Hudi, Apache Pinot, Ava Labs Firewood and AvalancheGo, Argo CD, Trino, Dapr, WooCommerce, Supabase Realtime and Canonical Juju
+- 🔭 Currently working on Apache XTable, Apache Hudi, Apache Pinot, Ava Labs Firewood and AvalancheGo, Argo CD, Trino, Dapr, WooCommerce, Supabase
 - 🌍 Based in India and open to remote backend and infrastructure roles
 - 📫 Reach me at neeraj.bryant1998@gmail.com
 - 💬 Ask me about Go, Rust, Java, Python, search indexing, query engines and table formats
