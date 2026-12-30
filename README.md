@@ -21,7 +21,7 @@
 - 🏗️ Most of my merged work is in Sourcegraph's zoekt, Lance, Ava Labs Firewood and Apache XTable
 - 🎯 I care most about correctness, so queries return the right rows, indexes agree with full scans and committed data stays safe
 - 📚 I get productive fast in large unfamiliar codebases, with merged changes in more than 20 open source repositories
-- 🔭 Currently working on Lance, Firewood, Apache Hudi, Apache XTable, Dapr and ClickHouse
+- 🔭 Currently working on Lance, Firewood, Sourcegraph, Apache Hudi, Apache XTable, Dapr and ClickHouse
 - 🌍 Based in India and open to remote backend and infrastructure roles
 - 📫 Reach me at neeraj.bryant1998@gmail.com
 - 💬 Ask me about Go, Rust, Java, Python, search indexing, query engines and table formats
