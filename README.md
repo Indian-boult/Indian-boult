@@ -65,7 +65,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Indian-boult&theme=tokyonight&hide_border=true" alt="Streak" />
+  <img height="170" src="https://raw.githubusercontent.com/Indian-boult/Indian-boult/output/streak-card.svg" alt="Contribution streak" />
 </p>
 
 <p align="center">
