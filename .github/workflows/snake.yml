@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution snake and streak card
 
 on:
   schedule:
@@ -33,6 +33,8 @@ jobs:
           INPUT_OUTPUTS: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Draw the streak card
+        run: node scripts/streak_card.mjs
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
